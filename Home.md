@@ -13,7 +13,7 @@ In here, it is checking on state-change for the variable `$stores`
 
 ```
 useEffect(() => {
-  if(Array.isArray($stores)){
+  if(Array.isArray($stores)){ //MainEntrace
      loadStores()
   }
 }, [$stores])
