@@ -1,4 +1,28 @@
-Welcome to the codestartdemo wiki!
+### UseEffect
+```
+useEffect(() => {}, [])
+```
+
+useEffect is a react hook that checks for the state of an value. For example
+
+```
+useEffect(() => {}, [$stores])
+```
+
+In here, it is checking on state-change for the variable `$stores`
+
+```
+useEffect(() => {
+  if(Array.isArray($stores)){
+     loadStores()
+  }
+}, [$stores])
+```
+In the above snippet, it call `loadStores` only and only if the $store is available.
+
+
+
+### Using Singleton Data
 
 ```
 var response = {}
