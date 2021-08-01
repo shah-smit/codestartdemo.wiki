@@ -47,3 +47,13 @@ this is fall mechanism meaning if singleton is unable to provide the data we nee
 ```
 }
 ```
+
+Logic:
+
+Company > unit_id
+
+unit name > camp_id
+
+camp name > base_id
+
+base name  > service_id
